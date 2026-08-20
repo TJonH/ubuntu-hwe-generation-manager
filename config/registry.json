@@ -1,0 +1,9 @@
+{
+  "schema": 4,
+  "management_key": ["ubuntu_series", "point_release", "generation", "revision"],
+  "series": {
+    "24.04": {"codename":"noble","baseline_point_release":"24.04","track":"GA","generation":"6.8"},
+    "26.04": {"codename":"resolute","baseline_point_release":"26.04","track":"GA","generation":"7.0"}
+  },
+  "releases": []
+}

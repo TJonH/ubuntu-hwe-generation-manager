@@ -1,0 +1,38 @@
+{
+  "schema": 4,
+  "architecture": "amd64",
+  "series_catalogs": [
+    {
+      "codename": "noble",
+      "display_codename": "Noble Numbat",
+      "release_prefix": "NOBLE",
+      "ubuntu_series": "24.04",
+      "baseline_point_release": "24.04",
+      "baseline_snapshot_id": "20240425T235959Z",
+      "baseline_meta_package": "linux-generic",
+      "probe_package": "linux-generic-hwe-24.04",
+      "milestones": [
+        {"point_release":"24.04","release_date":"2024-04-25","snapshot_id":"20240425T235959Z","track":"GA","generation":"6.8","revision":"R01","release_id":"NOBLE-24.04-GA-6.8-R01","status":"RELEASED","meta_package":"linux-generic"},
+        {"point_release":"24.04.1","release_date":"2024-08-29","snapshot_id":"20240829T235959Z","track":"GA","generation":"6.8","revision":"R01","release_id":"NOBLE-24.04.1-GA-6.8-R01","status":"RELEASED","meta_package":"linux-generic"},
+        {"point_release":"24.04.2","release_date":"2025-02-20","snapshot_id":"20250220T235959Z","track":"HWE","generation":"6.11","revision":"R01","release_id":"NOBLE-24.04.2-HWE-6.11-R01","status":"RELEASED","meta_package":"linux-generic-hwe-24.04"},
+        {"point_release":"24.04.3","release_date":"2025-08-07","snapshot_id":"20250807T235959Z","track":"HWE","generation":"6.14","revision":"R01","release_id":"NOBLE-24.04.3-HWE-6.14-R01","status":"RELEASED","meta_package":"linux-generic-hwe-24.04"},
+        {"point_release":"24.04.4","release_date":"2026-02-12","snapshot_id":"20260212T235959Z","track":"HWE","generation":"6.17","revision":"R01","release_id":"NOBLE-24.04.4-HWE-6.17-R01","status":"RELEASED","meta_package":"linux-generic-hwe-24.04"},
+        {"point_release":"24.04.5","release_date":"2026-09-10","snapshot_id":null,"track":"HWE","generation":"7.0","revision":"R01","release_id":"NOBLE-24.04.5-HWE-7.0-R01","status":"PENDING_POINT_RELEASE","meta_package":"linux-generic-hwe-24.04","release_media_url":"https://releases.ubuntu.com/24.04.5/SHA256SUMS"}
+      ]
+    },
+    {
+      "codename": "resolute",
+      "display_codename": "Resolute Raccoon",
+      "release_prefix": "RESOLUTE",
+      "ubuntu_series": "26.04",
+      "baseline_point_release": "26.04",
+      "baseline_snapshot_id": "20260423T235959Z",
+      "baseline_meta_package": "linux-generic",
+      "probe_package": "linux-generic",
+      "milestones": [
+        {"point_release":"26.04","release_date":"2026-04-23","snapshot_id":"20260423T235959Z","track":"GA","generation":"7.0","revision":"R01","release_id":"RESOLUTE-26.04-GA-7.0-R01","status":"RELEASED","meta_package":"linux-generic"},
+        {"point_release":"26.04.1","release_date":"2026-08-27","snapshot_id":null,"track":"GA","generation":"7.0","revision":"R01","release_id":"RESOLUTE-26.04.1-GA-7.0-R01","status":"PENDING_POINT_RELEASE","meta_package":"linux-generic","release_media_url":"https://releases.ubuntu.com/26.04.1/SHA256SUMS"}
+      ]
+    }
+  ]
+}
